@@ -1,0 +1,24 @@
+<svg width="120" height="160" viewBox="0 0 120 160" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#ffffff" stroke-width="3" stroke-linecap="round" fill="none">
+    <circle cx="60" cy="40" r="8" fill="#fff"/>
+    <line x1="60" y1="48" x2="60" y2="100"/>
+    <line x1="60" y1="60" x2="44" y2="80"/>
+    <line x1="60" y1="60" x2="76" y2="80"/>
+    <line x1="60" y1="100" x2="50" y2="120"/>
+    <line x1="60" y1="100" x2="70" y2="120"/>
+  </g>
+  <!-- Umbrella -->
+  <path d="M20 50 Q60 20 100 50 Z" fill="#fff" stroke="#fff" stroke-width="2"/>
+  <line x1="60" y1="50" x2="60" y2="80" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <!-- Rain drops -->
+  <g fill="#aee6ff">
+    <circle cx="40" cy="70" r="2">
+      <animate attributeName="cy" values="70;120" dur="1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="80" cy="70" r="2">
+      <animate attributeName="cy" values="70;120" dur="0.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

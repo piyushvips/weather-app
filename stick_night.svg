@@ -1,0 +1,16 @@
+<svg width="120" height="160" viewBox="0 0 120 160" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#ffffff" stroke-width="3" stroke-linecap="round" fill="none">
+    <circle cx="60" cy="40" r="8" fill="#fff"/>
+    <line x1="60" y1="48" x2="60" y2="100"/>
+    <line x1="60" y1="60" x2="44" y2="80"/>
+    <line x1="60" y1="60" x2="76" y2="80"/>
+    <line x1="60" y1="100" x2="50" y2="120"/>
+    <line x1="60" y1="100" x2="70" y2="120"/>
+  </g>
+  <!-- Moon -->
+  <circle cx="90" cy="25" r="10" fill="#fff" opacity="0.9"/>
+  <circle cx="95" cy="25" r="10" fill="#000" opacity="0.3"/>
+  <!-- Sleep motion -->
+  <text x="75" y="45" fill="#fff" font-size="10" opacity="0.8">Z</text>
+  <text x="80" y="35" fill="#fff" font-size="8" opacity="0.6">Z</text>
+</svg>

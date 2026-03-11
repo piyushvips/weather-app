@@ -1,0 +1,14 @@
+<svg width="120" height="160" viewBox="0 0 120 160" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#ffffff" stroke-width="3" stroke-linecap="round" fill="none">
+    <circle cx="60" cy="40" r="8" fill="#fff"/>
+    <line x1="60" y1="48" x2="60" y2="100"/>
+    <line x1="60" y1="60" x2="44" y2="80"/>
+    <line x1="60" y1="60" x2="76" y2="80"/>
+    <line x1="60" y1="100" x2="50" y2="120"/>
+    <line x1="60" y1="100" x2="70" y2="120"/>
+  </g>
+  <!-- Lightning bolt -->
+  <polygon points="70,55 80,55 70,80 85,80 65,110" fill="#fff">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </polygon>
+</svg>

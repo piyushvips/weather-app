@@ -1,0 +1,23 @@
+<svg width="120" height="160" viewBox="0 0 120 160" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#ffffff" stroke-width="3" stroke-linecap="round" fill="none">
+    <circle cx="60" cy="40" r="8" fill="#fff"/>
+    <line x1="60" y1="48" x2="60" y2="100"/>
+    <line x1="60" y1="60" x2="44" y2="80"/>
+    <line x1="60" y1="60" x2="76" y2="80"/>
+    <line x1="60" y1="100" x2="50" y2="120"/>
+    <line x1="60" y1="100" x2="70" y2="120"/>
+  </g>
+  <!-- Shiver -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0;2;0;-2;0" dur="0.4s" repeatCount="indefinite"/>
+  </g>
+  <!-- Snowflakes -->
+  <g fill="#fff">
+    <circle cx="40" cy="60" r="2">
+      <animate attributeName="cy" values="60;120" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="80" cy="65" r="2">
+      <animate attributeName="cy" values="65;125" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

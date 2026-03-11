@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Buddy</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div id="bg">
+    <div id="gradient"></div>
+    <div id="sunGlow"></div>
+  </div>
+
+  <div class="app">
+    <div class="card">
+      <h1 class="app-title">🌤️ Weather Buddy</h1>
+
+      <div class="controls">
+        <input id="locationInput" type="text" placeholder="Enter location...">
+        <button id="btnSearch">Search</button>
+        <button id="btnDetect">📍</button>
+        <button id="btnVoice">🎙️</button>
+      </div>
+
+      <div class="current">
+        <div class="left">
+          <h2 id="cityName">--</h2>
+          <div class="temp" id="temp">--°C</div>
+          <div id="condText">--</div>
+          <div class="meta">
+            <span id="humidity">💧 --%</span>
+            <span id="wind">🌬️ -- kph</span>
+            <span id="precip">☂️ -- mm</span>
+            <span id="aqi" class="hidden">🌫️ AQI --</span>
+          </div>
+        </div>
+        <div class="right">
+          <img id="weatherIcon" alt="Weather icon">
+          <div class="stickman-wrap" id="stickmanWrap"></div>
+        </div>
+      </div>
+
+      <div class="forecast" id="forecast"></div>
+      <div class="hourly hidden" id="hourlySection">
+        <canvas id="hourlyChart"></canvas>
+      </div>
+
+      <div class="error hidden" id="errorMsg"></div>
+      <div class="footer">Made with ❤️ by Piyush | Powered by WeatherAPI & OpenAI</div>
+    </div>
+  </div>
+
+  <div id="chatBubble" class="hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
